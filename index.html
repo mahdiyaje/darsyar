@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202B40">
+  <title>درس‌یار | سامانه آموزشی</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202B40'/%3E%3Ctext x='32' y='43' font-size='36' text-anchor='middle' fill='white' font-family='Tahoma'%3E%D8%AF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <main class="login-shell" id="loginView">
+      <section class="login-card">
+        <div class="brand-mark">د</div>
+        <p class="eyebrow">سامانه یکپارچه آموزشی</p>
+        <h1>درس‌یار</h1>
+        <p class="muted">ورود به فضای آموزشی مدرسه</p>
+        <form id="loginForm">
+          <label for="username">نام کاربری</label>
+          <input id="username" autocomplete="username" placeholder="نام کاربری را وارد کنید" required>
+          <label for="password">رمز عبور</label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="رمز عبور را وارد کنید" required>
+          <button class="primary full" type="submit">ورود به سامانه</button>
+          <p class="error" id="loginError" role="alert"></p>
+        </form>
+
+      </section>
+    </main>
+    <div id="dashboardView" class="hidden"></div>
+  </div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
